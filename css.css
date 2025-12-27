@@ -1,0 +1,18 @@
+.grid{
+     display:grid;
+     grid-templet-columan :repeat(auto-fit,minmax(200px,1fr));
+     gap: 1 rem;
+     padding : 1 rem;
+}
+
+ .product{
+    background:rebeccapurple;
+    padding: 1 rem;
+    border-radius: 10;
+    text-align:center;
+ }
+  .navbar{
+    
+  }
+
+  
